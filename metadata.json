@@ -1,0 +1,7 @@
+{
+  "uuid": "week-number@local",
+  "name": "Week Number",
+  "description": "Show the current ISO week in the top bar (e.g. 2026 W47).",
+  "shell-version": ["46"],
+  "version": 1
+}
